@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bloom — Your Self-Care Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">🌸 Bloom</div>
+    <nav>
+      <button class="nav-btn active" data-section="tips">Daily Tips</button>
+      <button class="nav-btn" data-section="mood">Mood</button>
+      <button class="nav-btn" data-section="journal">Journal</button>
+      <button class="nav-btn" data-section="quotes">Quotes</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-date" id="hero-date"></p>
+      <h1>Hello, beautiful. <br/><em>How are you today?</em></h1>
+      <p class="hero-sub">This is your space — to breathe, reflect, and bloom.</p>
+    </section>
+
+    <!-- Daily Tips -->
+    <section id="tips" class="section active">
+      <h2 class="section-title">Today's Self-Care Tips</h2>
+      <div class="tips-grid" id="tips-grid"></div>
+      <button class="btn-refresh" id="refresh-tips">✨ Refresh Tips</button>
+    </section>
+
+    <!-- Mood Tracker -->
+    <section id="mood" class="section">
+      <h2 class="section-title">How are you feeling?</h2>
+      <div class="mood-picker">
+        <button class="mood-btn" data-mood="radiant" title="Radiant">🌟</button>
+        <button class="mood-btn" data-mood="happy" title="Happy">😊</button>
+        <button class="mood-btn" data-mood="calm" title="Calm">😌</button>
+        <button class="mood-btn" data-mood="tired" title="Tired">😴</button>
+        <button class="mood-btn" data-mood="anxious" title="Anxious">😟</button>
+        <button class="mood-btn" data-mood="sad" title="Sad">💙</button>
+      </div>
+      <p class="mood-label" id="mood-label">Tap an emoji to log your mood</p>
+      <div class="mood-history" id="mood-history"></div>
+    </section>
+
+    <!-- Journal -->
+    <section id="journal" class="section">
+      <h2 class="section-title">My Journal</h2>
+      <div class="journal-prompts" id="journal-prompt-box">
+        <p class="prompt-label">Today's prompt:</p>
+        <p class="prompt-text" id="journal-prompt"></p>
+        <button class="btn-small" id="new-prompt">New prompt</button>
+      </div>
+      <textarea id="journal-entry" placeholder="Write freely... this is just for you." rows="7"></textarea>
+      <div class="journal-actions">
+        <button class="btn-primary" id="save-entry">Save Entry</button>
+        <span class="save-status" id="save-status"></span>
+      </div>
+      <div class="journal-list" id="journal-list"></div>
+    </section>
+
+    <!-- Quotes -->
+    <section id="quotes" class="section">
+      <h2 class="section-title">Words That Lift You</h2>
+      <div class="quote-card" id="quote-card">
+        <p class="quote-text" id="quote-text"></p>
+        <p class="quote-author" id="quote-author"></p>
+      </div>
+      <button class="btn-refresh" id="next-quote">Next Quote →</button>
+      <div class="quotes-grid" id="quotes-grid"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with 💗 for every woman who deserves a moment for herself.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
